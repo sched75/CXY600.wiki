@@ -8,9 +8,9 @@ You will find following all project documentation step by step.
 
 [Project requirements](CXY600---Project-requirements)
 
-[Evolution of design](CXY600---Evolution-of-design)
+[Evolution of design](CXY600---Evolutions-in-design)
 
-[Evolution in Sourcing](CXY600---Evoltion-in-sourcing)
+[Evolution in Sourcing](CXY600---Evoltions-in-sourcing)
 
 [Global Advancement](CXY600---Global-advancement)
 

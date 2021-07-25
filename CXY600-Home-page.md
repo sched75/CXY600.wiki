@@ -10,7 +10,7 @@ You will find following all project documentation step by step.
 
 [Evolution of design](CXY600---Evolutions-in-design)
 
-[Evolution in Sourcing](CXY600---Evoltions-in-sourcing)
+[Evolution in Sourcing](CXY600---Evolutions-in-sourcing)
 
 [Global Advancement](CXY600---Global-advancement)
 
